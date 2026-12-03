@@ -75,6 +75,23 @@
   .tips{margin:0;padding:0;list-style:none}
   .tips li{font-size:13.5px;padding:8px 12px;border-radius:12px;background:#fffbeb;margin-bottom:6px}
 
+  .day.xmas .cover{background:linear-gradient(135deg,#16a34a,#15803d 50%,#b91c1c)}
+  .day.xmas .cover::after{content:"🎄"}
+  .day.sky .cover{background:linear-gradient(135deg,#1e3a8a,#4338ca 55%,#7c3aed)}
+  .day.sky .cover::after{content:"🗼"}
+  .day.gyo .cover{background:linear-gradient(135deg,#eab308,#ea580c 55%,#b91c1c)}
+  .day.gyo .cover::after{content:"🍂"}
+  .day.rop .cover{background:linear-gradient(135deg,#0f172a,#1e40af 55%,#0891b2)}
+  .day.rop .cover::after{content:"✨"}
+  
+  .toc{display:grid;gap:8px;margin:0 0 22px}
+  .toc a{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:16px;padding:10px 14px;color:inherit;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+  .toc a:active{background:#f1f5f9}
+  .toc .ti{font-size:24px;width:32px;text-align:center}
+  .toc .tn{font-weight:700;font-size:15.5px;line-height:1.4}
+  .toc .td{font-size:13px;color:var(--sub)}
+  .toc a::after{content:"›";margin-left:auto;color:#c3c8d0;font-size:20px}
+  .day{scroll-margin-top:12px}
 </style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='fga' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fbbf24'/%3E%3Cstop offset='1' stop-color='%23f97316'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23fga)'/%3E%3Cpath d='M16 5.5 4.8 15h3.4v10.5h15.6V15h3.4Z' fill='%23fff'/%3E%3Cpath d='M16 22.2c-.3-.3-3.6-2.6-3.6-4.8a1.9 1.9 0 0 1 3.6-.9 1.9 1.9 0 0 1 3.6.9c0 2.2-3.3 4.5-3.6 4.8Z' fill='%23fb7185'/%3E%3C/svg%3E">
 <style>
@@ -107,8 +124,184 @@
 <h1 class="pg">🚃 最近的出行</h1>
 <p class="lead">未来 1 个月 · 一家 3 口 · 以前去过的看 <a href="history/" style="color:#0369a1;font-weight:700;text-decoration:none">📒 去过的出行</a></p>
 
-<p class="lead">现在还没有定下来的出行。</p>
+<nav class="toc">
+  <a href="#t-gyo"><span class="ti">🍂</span><span><div class="tn">新宿御苑 看红叶・银杏</div><div class="td">12/11（五）暂定 · 上午</div></span></a>
+  <a href="#t-xmas"><span class="ti">🎄</span><span><div class="tn">上野 圣诞降临节</div><div class="td">日期待定 · 傍晚</div></span></a>
+  <a href="#t-sky"><span class="ti">🗼</span><span><div class="tn">晴空塔 梦幻圣诞</div><div class="td">日期待定 · 傍晚</div></span></a>
+  <a href="#t-rop"><span class="ti">✨</span><span><div class="tn">六本木 圣诞灯饰</div><div class="td">日期待定 · 傍晚</div></span></a>
+</nav>
 
+<article class="day gyo" id="t-gyo">
+  <div class="cover">
+    <div class="when">12/11（五）暂定 · 上午</div>
+    <h2>新宿御苑 看红叶・银杏</h2>
+    <div class="chips"><span>🚃 电车</span><span>🎟 大人 500 · 中学生以下免费</span><span>💴 约 1,500 円 ＋ 午饭</span></div>
+  </div>
+
+  <div class="body">
+    <div class="sec">🕘 大概的流程</div>
+    <div class="gantt">
+      <a class="g-row" href="#g1"><div class="g-lb"><span class="g-ic">🚃</span>坐电车去新宿<em>30 分</em></div><div class="g-tr"><i class="ride" style="width:33%"></i></div></a>
+      <a class="g-row" href="#g2"><div class="g-lb"><span class="g-ic">🍂</span>园里转一圈看红叶<em>1.5 小时</em></div><div class="g-tr"><i class="leaf" style="width:100%"></i></div></a>
+      <a class="g-row" href="#g3"><div class="g-lb"><span class="g-ic">🏃</span>草坪上跑<em>45 分</em></div><div class="g-tr"><i class="play" style="width:50%"></i></div></a>
+      <a class="g-row" href="#g4"><div class="g-lb"><span class="g-ic">🍱</span>午饭<em>1 小时</em></div><div class="g-tr"><i class="eat" style="width:67%"></i></div></a>
+      <a class="g-row" href="#g5"><div class="g-lb"><span class="g-ic">🏠</span>回家<em>30 分</em></div><div class="g-tr"><i class="ride" style="width:33%"></i></div></a>
+      <p class="g-sum">一共约 4.5 小时（9:30 出发 → 14:00 左右到家）</p>
+    </div>
+    <ol class="tl">
+      <li id="g1"><span class="ico">🚃</span><div><div class="tm">9:30 – 10:00<span class="dur">30 分</span></div><div class="tt">坐电车去新宿，从新宿門进</div><div class="ds">9:00 开园，早去人少</div></div></li>
+      <li id="g2" class="hl"><span class="ico">🍂</span><div><div class="tm">10:00 – 11:30<span class="dur">1.5 小时</span></div><div class="tt">梧桐（プラタナス）大道 → 温室旁的大银杏 → もみじ山</div><div class="ds">もみじ山的枫叶是园里最晚红的，12 月去正好</div></div></li>
+      <li id="g3"><span class="ico">🏃</span><div><div class="tm">11:30 – 12:15<span class="dur">45 分</span></div><div class="tt">大草坪上跑一跑</div><div class="ds">草坪很大，孩子可以随便跑</div></div></li>
+      <li id="g4"><span class="ico">🍱</span><div><div class="tm">12:15 – 13:15<span class="dur">1 小时</span></div><div class="tt">午饭</div><div class="ds">园里或新宿站附近 · 地方还没定</div></div></li>
+      <li id="g5"><span class="ico">🏠</span><div><div class="tm">13:30 – 14:00<span class="dur">30 分</span></div><div class="tt">坐电车回家</div><div class="ds">孩子午睡前到家</div></div></li>
+    </ol>
+
+    <div class="sec">🎒 带什么</div>
+    <div class="bring">
+      <div><b>🧥</b>外套</div>
+      <div><b>🥤</b>水・零食</div>
+      <div><b>🧺</b>野餐垫</div>
+      <div><b>🧻</b>湿巾・垃圾袋</div>
+      <div><b>💴</b>门票 500 × 2</div>
+    </div>
+
+    <div class="sec">⚠️ 注意</div>
+    <ul class="tips">
+      <li><b>红叶：12/3 时点约 6 成变色，见顷预测 12/12 左右起，落叶 12/27 左右起</b>（出处 weathernews）· 12/2 的投稿里还有绿的银杏 · <b>12/10 再查一次红叶和天气</b></li>
+      <li>9:00〜16:30（最后入园 16:00）· <b>每周一休园</b></li>
+      <li>园内禁止带酒、不能玩球类游戏</li>
+      <li>官网：<a target="_blank" rel="noopener" href="https://policies.env.go.jp/national-garden/shinjukugyoen/index.html" style="color:#0369a1">新宿御苑</a> · 红叶：<a target="_blank" rel="noopener" href="https://weathernews.jp/koyo/spot/24435/" style="color:#0369a1">weathernews</a></li>
+    </ul>
+  </div>
+</article>
+<article class="day xmas" id="t-xmas">
+  <div class="cover">
+    <div class="when">日期待定（12/25 前）· 下午到晚上 · 天黑后看灯饰</div>
+    <h2>上野 东京圣诞降临节（東京クリスマスアドベント）</h2>
+    <div class="chips"><span>🚃 电车</span><span>🆓 入场免费</span><span>💴 车票 ＋ 晚饭</span></div>
+  </div>
+
+  <div class="body">
+    <div class="sec">🕒 大概的流程</div>
+    <div class="gantt">
+      <a class="g-row" href="#x1"><div class="g-lb"><span class="g-ic">🚃</span>坐电车去上野<em>30 分</em></div><div class="g-tr"><i class="ride" style="width:50%"></i></div></a>
+      <a class="g-row" href="#x2"><div class="g-lb"><span class="g-ic">🎅</span>看圣诞老人<em>45 分</em></div><div class="g-tr"><i class="play" style="width:75%"></i></div></a>
+      <a class="g-row" href="#x3"><div class="g-lb"><span class="g-ic">✨</span>不忍池看灯饰<em>1 小时</em></div><div class="g-tr"><i class="leaf" style="width:100%"></i></div></a>
+      <a class="g-row" href="#x4"><div class="g-lb"><span class="g-ic">🎵</span>听现场演奏<em>20 分</em></div><div class="g-tr"><i class="play" style="width:33%"></i></div></a>
+      <a class="g-row" href="#x5"><div class="g-lb"><span class="g-ic">🍜</span>晚饭<em>1 小时</em></div><div class="g-tr"><i class="eat" style="width:100%"></i></div></a>
+      <a class="g-row" href="#x6"><div class="g-lb"><span class="g-ic">🏠</span>回家<em>30 分</em></div><div class="g-tr"><i class="ride" style="width:50%"></i></div></a>
+      <p class="g-sum">一共约 4 小时（15:00 出发 → 19:00 左右到家）</p>
+    </div>
+    <ol class="tl">
+      <li id="x1"><span class="ico">🚃</span><div><div class="tm">15:00 – 15:30<span class="dur">30 分</span></div><div class="tt">坐电车去上野</div><div class="ds">JR 上野站出来走几分钟就是会场</div></div></li>
+      <li id="x2" class="hl"><span class="ico">🎅</span><div><div class="tm">15:30 – 16:15<span class="dur">45 分</span></div><div class="tt">袴腰広場：100 多个圣诞老人</div><div class="ds">趁天还亮看各国圣诞老人的展示 · 熊猫「パンダコパンダ」不定期出来见面</div></div></li>
+      <li id="x3" class="hl"><span class="ico">✨</span><div><div class="tm">16:20 – 17:20<span class="dur">1 小时</span></div><div class="tt">走到不忍池看灯饰</div><div class="ds">16:30 左右天黑 · 大型灯饰，光的马车・气球・小火车（介绍网站写的，官网没写，到了看）</div></div></li>
+      <li id="x4"><span class="ico">🎵</span><div><div class="tm">17:30 – 17:50<span class="dur">20 分</span></div><div class="tt">免费的现场演奏</div><div class="ds">每天的时间不一样（有一天是 17:30・18:30・19:30・20:30）· 不能占座</div></div></li>
+      <li id="x5"><span class="ico">🍜</span><div><div class="tm">17:50 – 18:30<span class="dur">40 分〜1 小时</span></div><div class="tt">晚饭</div><div class="ds">会场的摊位（热饮装在限定马克杯里）或上野站附近 · 地方还没定</div></div></li>
+      <li id="x6"><span class="ico">🏠</span><div><div class="tm">18:30 – 19:00<span class="dur">30 分</span></div><div class="tt">坐电车回家</div><div class="ds">孩子困了就早点走</div></div></li>
+    </ol>
+
+    <div class="sec">🎒 带什么</div>
+    <div class="bring">
+      <div><b>🧥</b>厚外套・帽子・手套</div>
+      <div><b>🥤</b>水・零食</div>
+      <div><b>🧻</b>湿巾・垃圾袋</div>
+      <div><b>📱</b>手机充电宝（拍照）</div>
+    </div>
+
+    <div class="sec">⚠️ 注意</div>
+    <ul class="tips">
+      <li>不忍池那边<b>周一〜四 15:00 才开</b>，周五〜日・节假日 12:00〜22:00 · 袴腰広場 12:00〜23:00</li>
+      <li>天黑后在池边很冷，比白天多穿一件</li>
+      <li>下雨照常开，但可能提前结束 · 户外马戏「AURA」要另外买票，这次不看</li>
+      <li>官网：<a target="_blank" rel="noopener" href="https://christmas-advent.jp/tokyo-ueno/" style="color:#0369a1">christmas-advent.jp</a></li>
+    </ul>
+  </div>
+</article>
+
+<article class="day sky" id="t-sky">
+  <div class="cover">
+    <div class="when">日期待定（12/25 前）· 傍晚到晚上 · 塔不亮灯的日子别去</div>
+    <h2>晴空塔 梦幻圣诞（ドリームクリスマス）</h2>
+    <div class="chips"><span>🚃 电车</span><span>🆓 不上展望台就免费</span><span>💴 车票 ＋ 晚饭</span></div>
+  </div>
+
+  <div class="body">
+    <div class="sec">🕓 大概的流程</div>
+    <div class="gantt">
+      <a class="g-row" href="#k1"><div class="g-lb"><span class="g-ic">🚃</span>坐电车去押上<em>40 分</em></div><div class="g-tr"><i class="ride" style="width:67%"></i></div></a>
+      <a class="g-row" href="#k2"><div class="g-lb"><span class="g-ic">🎄</span>圣诞市集・灯饰<em>1 小时</em></div><div class="g-tr"><i class="play" style="width:100%"></i></div></a>
+      <a class="g-row" href="#k3"><div class="g-lb"><span class="g-ic">🗼</span>塔亮灯・吉祥物<em>30 分</em></div><div class="g-tr"><i class="leaf" style="width:50%"></i></div></a>
+      <a class="g-row" href="#k4"><div class="g-lb"><span class="g-ic">🍜</span>晚饭<em>1 小时</em></div><div class="g-tr"><i class="eat" style="width:100%"></i></div></a>
+      <a class="g-row" href="#k5"><div class="g-lb"><span class="g-ic">🏠</span>回家<em>40 分</em></div><div class="g-tr"><i class="ride" style="width:67%"></i></div></a>
+      <p class="g-sum">一共约 4 小时（15:40 出发 → 19:40 左右到家）</p>
+    </div>
+    <ol class="tl">
+      <li id="k1"><span class="ico">🚃</span><div><div class="tm">15:40 – 16:20<span class="dur">40 分</span></div><div class="tt">坐电车去押上（スカイツリー前）</div><div class="ds">出站直接进晴空塔城</div></div></li>
+      <li id="k2" class="hl"><span class="ico">🎄</span><div><div class="tm">16:20 – 17:20<span class="dur">1 小时</span></div><div class="tt">4 楼圣诞市集 ＋ 城里的灯饰</div><div class="ds">市集在 4 楼スカイアリーナ（11:00〜22:00），有约 4m 长的巨大圣诞面包「シュトレン」· 灯饰 16:00 起：8m 的许愿树・流星一样的光之穹顶</div></div></li>
+      <li id="k3" class="hl"><span class="ico">🗼</span><div><div class="tm">17:30 – 18:00<span class="dur">30 分</span></div><div class="tt">晴空塔亮灯 ＋ 吉祥物ソラカラちゃん</div><div class="ds">17:30 塔开始亮灯，3 种圣诞灯光约 15 分钟换一次 · 17:30 那场吉祥物见面在 4 楼入口层（平时在展望台上；不买展望台票能不能见，官网没写，到了看）</div></div></li>
+      <li id="k4"><span class="ico">🍜</span><div><div class="tm">18:00 – 19:00<span class="dur">1 小时</span></div><div class="tt">晚饭</div><div class="ds">晴空塔城（ソラマチ）里或圣诞市集 · 地方还没定</div></div></li>
+      <li id="k5"><span class="ico">🏠</span><div><div class="tm">19:00 – 19:40<span class="dur">40 分</span></div><div class="tt">坐电车回家</div><div class="ds">孩子困了就早点走</div></div></li>
+    </ol>
+
+    <div class="sec">🎒 带什么</div>
+    <div class="bring">
+      <div><b>🧥</b>厚外套・帽子・手套</div>
+      <div><b>🥤</b>水・零食</div>
+      <div><b>🧻</b>湿巾・垃圾袋</div>
+      <div><b>📱</b>手机充电宝（拍照）</div>
+    </div>
+
+    <div class="sec">⚠️ 注意</div>
+    <ul class="tips">
+      <li><b>塔不亮灯的日子：12/5（六）・12/6（日）・12/9（三）・12/12（六）・12/19（六）</b> · 周末能去的是 12/13（日）・12/20（日）</li>
+      <li>12/1〜12/25 在馆内跟戴圣诞帽的工作人员说「ドリームクリスマス！」能拿一张贴纸（每人 1 张，发完为止）</li>
+      <li>展望台这次不上（要另外买票）· 水族馆的「花园鳗圣诞树」也要门票，这次不进</li>
+      <li>官网：<a target="_blank" rel="noopener" href="https://www.tokyo-skytree.jp/event/christmas2026/" style="color:#0369a1">tokyo-skytree.jp</a></li>
+    </ul>
+  </div>
+</article>
+<article class="day rop" id="t-rop">
+  <div class="cover">
+    <div class="when">日期待定（12/25 前）· 傍晚到晚上 · 天黑后看灯饰</div>
+    <h2>六本木 圣诞灯饰（けやき坂 ＋ 圣诞市集）</h2>
+    <div class="chips"><span>🚃 电车</span><span>🆓 免费</span><span>💴 车票 ＋ 晚饭</span></div>
+  </div>
+
+  <div class="body">
+    <div class="sec">🕓 大概的流程</div>
+    <div class="gantt">
+      <a class="g-row" href="#r1"><div class="g-lb"><span class="g-ic">🚃</span>坐电车去六本木<em>40 分</em></div><div class="g-tr"><i class="ride" style="width:67%"></i></div></a>
+      <a class="g-row" href="#r2"><div class="g-lb"><span class="g-ic">🥨</span>圣诞市集<em>30 分</em></div><div class="g-tr"><i class="play" style="width:50%"></i></div></a>
+      <a class="g-row" href="#r3"><div class="g-lb"><span class="g-ic">✨</span>けやき坂・毛利庭園 灯饰<em>1 小时</em></div><div class="g-tr"><i class="leaf" style="width:100%"></i></div></a>
+      <a class="g-row" href="#r4"><div class="g-lb"><span class="g-ic">🍜</span>晚饭<em>1 小时</em></div><div class="g-tr"><i class="eat" style="width:100%"></i></div></a>
+      <a class="g-row" href="#r5"><div class="g-lb"><span class="g-ic">🏠</span>回家<em>40 分</em></div><div class="g-tr"><i class="ride" style="width:67%"></i></div></a>
+      <p class="g-sum">一共约 4 小时（15:50 出发 → 19:50 左右到家）</p>
+    </div>
+    <ol class="tl">
+      <li id="r1"><span class="ico">🚃</span><div><div class="tm">15:50 – 16:30<span class="dur">40 分</span></div><div class="tt">坐电车去六本木ヒルズ</div><div class="ds">日比谷線 六本木站直通</div></div></li>
+      <li id="r2"><span class="ico">🥨</span><div><div class="tm">16:30 – 17:00<span class="dur">30 分</span></div><div class="tt">大屋根プラザ 圣诞市集</div><div class="ds">再现德国斯图加特的圣诞市集，10 家店 · 11:00〜21:00 · 热饮・圣诞面包シュトーレン</div></div></li>
+      <li id="r3" class="hl"><span class="ico">✨</span><div><div class="tm">17:00 – 18:00<span class="dur">1 小时</span></div><div class="tt">けやき坂 灯饰 → 毛利庭園</div><div class="ds">17:00 点灯，约 97 万灯的 400m 林荫道 · 在「エンポリオ アルマーニ」和「蔦屋書店」附近能和东京塔一起拍 · 毛利庭園 17:00〜23:00 也有灯饰</div></div></li>
+      <li id="r4"><span class="ico">🍜</span><div><div class="tm">18:00 – 19:00<span class="dur">1 小时</span></div><div class="tt">晚饭</div><div class="ds">六本木ヒルズ里 · 地方还没定</div></div></li>
+      <li id="r5"><span class="ico">🏠</span><div><div class="tm">19:10 – 19:50<span class="dur">40 分</span></div><div class="tt">坐电车回家</div><div class="ds">孩子困了就早点走</div></div></li>
+    </ol>
+
+    <div class="sec">🎒 带什么</div>
+    <div class="bring">
+      <div><b>🧥</b>厚外套・帽子・手套</div>
+      <div><b>🥤</b>水・零食</div>
+      <div><b>🧻</b>湿巾・垃圾袋</div>
+      <div><b>📱</b>手机充电宝（拍照）</div>
+    </div>
+
+    <div class="sec">⚠️ 注意</div>
+    <ul class="tips">
+      <li>けやき坂 17:00〜22:00，到 12/25 · 坡道人多，<b>孩子要牵好</b>，婴儿车不太好走</li>
+      <li>体力还有的话：走约 10 分钟到 東京ミッドタウン，11/26〜12/25 也有灯饰（17:00〜23:00，免费）· 芝生広場的滑冰场 12/5 开始</li>
+      <li>官网：<a target="_blank" rel="noopener" href="https://www.christmas.hills-site.com/" style="color:#0369a1">ROPPONGI HILLS CHRISTMAS</a></li>
+    </ul>
+  </div>
+</article>
 </main>
 <script>
 // 本地（file://）打开时，文件夹链接不会自动找 index.html，补上。GitHub Pages 上不变
