@@ -83,6 +83,8 @@
   .day.gyo .cover::after{content:"🍂"}
   .day.rop .cover{background:linear-gradient(135deg,#0f172a,#1e40af 55%,#0891b2)}
   .day.rop .cover::after{content:"✨"}
+  .day.cine .cover{background:linear-gradient(135deg,#f43f5e,#f97316 55%,#facc15)}
+  .day.cine .cover::after{content:"🎬"}
   
   .toc{display:grid;gap:8px;margin:0 0 22px}
   .toc a{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:16px;padding:10px 14px;color:inherit;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.05)}
@@ -106,6 +108,7 @@
 .fam-nav a.he{background:#eceafd;color:#4f46e5}.fam-nav a.he:hover,.fam-nav a.he.on{background:#4f46e5;color:#fff}
 .fam-nav a.talk{background:#e3f6ee;color:#10b981}.fam-nav a.talk:hover,.fam-nav a.talk.on{background:#10b981;color:#fff}
 .fam-nav a.trip{background:#e0f2fe;color:#0284c7}.fam-nav a.trip:hover,.fam-nav a.trip.on{background:#0ea5e9;color:#fff}
+.fam-nav a.food{background:#fdf1d8;color:#d97706}.fam-nav a.food:hover,.fam-nav a.food.on{background:#f59e0b;color:#fff}
 .fam-bc{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 10px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
 .fam-bc a{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:99px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.05);color:#6b7585;font-size:12.5px;font-weight:600;text-decoration:none}
 .fam-bc a.cur{background:var(--bcs);color:var(--bc);box-shadow:none}
@@ -113,11 +116,11 @@
 .fam-nav a svg{width:22px;height:22px;margin-right:4px;flex:none}.fam-bc a svg{width:18px;height:18px;margin-right:4px;flex:none}
 .fam-bc + h1{margin-top:0!important}
 @media (max-width:720px){.fam-in{gap:14px;padding:0 16px}}
-@media (max-width:420px){.fam-brand span{display:none}.fam-nav a{padding:0 11px}}
+@media (max-width:420px){.fam-brand span{display:none}.fam-in{gap:8px;padding:0 10px}.fam-nav{gap:5px}.fam-nav a{padding:0 7px;font-size:13px}.fam-nav a svg{width:18px;height:18px;margin-right:2px}}  /* 5 个按钮在手机一行放下（2026/12/09 加「美食」） */
 </style>
 </head>
 <body>
-<div class="fam-bar"><div class="fam-in"><a class="fam-brand" href="../"><svg viewBox="0 0 32 32"><defs><linearGradient id="fga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#fga)"/><path d="M16 5.5 4.8 15h3.4v10.5h15.6V15h3.4Z" fill="#fff"/><path d="M16 22.2c-.3-.3-3.6-2.6-3.6-4.8a1.9 1.9 0 0 1 3.6-.9 1.9 1.9 0 0 1 3.6.9c0 2.2-3.3 4.5-3.6 4.8Z" fill="#fb7185"/></svg><span>美好家园</span></a><nav class="fam-nav"><a class="she" href="../wife/"><svg viewBox="0 0 44 44"><path d="M8 26c0-10 6-17 14-17s14 7 14 17v12H8Z" fill="#1f1a17"/><circle cx="22" cy="23" r="11" fill="#fbe0c8"/><path d="M11 21c1-7 6-11 11-11s10 4 11 11c-4-1-8-4-10-7-2 4-7 6-12 7Z" fill="#1f1a17"/><circle cx="18" cy="24" r="1.3" fill="#3b2a20"/><circle cx="26" cy="24" r="1.3" fill="#3b2a20"/><ellipse cx="15.5" cy="27.5" rx="2" ry="1.2" fill="#f9a8c0" opacity=".8"/><ellipse cx="28.5" cy="27.5" rx="2" ry="1.2" fill="#f9a8c0" opacity=".8"/><path d="M19.5 28.5q2.5 2.2 5 0" stroke="#c2410c" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>老婆</a><a class="he" href="../husband/"><svg viewBox="0 0 44 44"><circle cx="22" cy="24" r="11.5" fill="#fbe0c8"/><path d="M10.5 22c0-8 5-12.5 11.5-12.5S33.5 14 33.5 22c-2-3-5-5-8-5.5-3 2-9 3.5-15 5.5Z" fill="#1f1a17"/><circle cx="18" cy="25" r="1.3" fill="#3b2a20"/><circle cx="26" cy="25" r="1.3" fill="#3b2a20"/><path d="M15.5 21.5h4M24.5 21.5h4" stroke="#1f1a17" stroke-width="1.3" stroke-linecap="round"/><path d="M19.5 29q2.5 2.2 5 0" stroke="#c2410c" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>老公</a><a class="talk" href="../talk/">🕊 沟通</a><a class="trip on" href="../trip/">🚃 出行</a></nav></div></div>
+<div class="fam-bar"><div class="fam-in"><a class="fam-brand" href="../"><svg viewBox="0 0 32 32"><defs><linearGradient id="fga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#fga)"/><path d="M16 5.5 4.8 15h3.4v10.5h15.6V15h3.4Z" fill="#fff"/><path d="M16 22.2c-.3-.3-3.6-2.6-3.6-4.8a1.9 1.9 0 0 1 3.6-.9 1.9 1.9 0 0 1 3.6.9c0 2.2-3.3 4.5-3.6 4.8Z" fill="#fb7185"/></svg><span>美好家园</span></a><nav class="fam-nav"><a class="she" href="../wife/"><svg viewBox="0 0 44 44"><path d="M8 26c0-10 6-17 14-17s14 7 14 17v12H8Z" fill="#1f1a17"/><circle cx="22" cy="23" r="11" fill="#fbe0c8"/><path d="M11 21c1-7 6-11 11-11s10 4 11 11c-4-1-8-4-10-7-2 4-7 6-12 7Z" fill="#1f1a17"/><circle cx="18" cy="24" r="1.3" fill="#3b2a20"/><circle cx="26" cy="24" r="1.3" fill="#3b2a20"/><ellipse cx="15.5" cy="27.5" rx="2" ry="1.2" fill="#f9a8c0" opacity=".8"/><ellipse cx="28.5" cy="27.5" rx="2" ry="1.2" fill="#f9a8c0" opacity=".8"/><path d="M19.5 28.5q2.5 2.2 5 0" stroke="#c2410c" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>老婆</a><a class="he" href="../husband/"><svg viewBox="0 0 44 44"><circle cx="22" cy="24" r="11.5" fill="#fbe0c8"/><path d="M10.5 22c0-8 5-12.5 11.5-12.5S33.5 14 33.5 22c-2-3-5-5-8-5.5-3 2-9 3.5-15 5.5Z" fill="#1f1a17"/><circle cx="18" cy="25" r="1.3" fill="#3b2a20"/><circle cx="26" cy="25" r="1.3" fill="#3b2a20"/><path d="M15.5 21.5h4M24.5 21.5h4" stroke="#1f1a17" stroke-width="1.3" stroke-linecap="round"/><path d="M19.5 29q2.5 2.2 5 0" stroke="#c2410c" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>老公</a><a class="talk" href="../talk/">🕊 沟通</a><a class="trip on" href="../trip/">🚃 出行</a><a class="food" href="../food/">🍳 美食</a></nav></div></div>
 <main class="wrap">
 
 <nav class="fam-bc" style="--bc:#0ea5e9;--bcs:#e0f2fe"><a href="../">🏡 美好家园</a><span class="sep">›</span><a class="cur" href="#">🚃 出行</a></nav>
@@ -126,6 +129,7 @@
 
 <nav class="toc">
   <a href="#t-gyo"><span class="ti">🍂</span><span><div class="tn">新宿御苑 看红叶・银杏</div><div class="td">12/11（五）暂定 · 上午</div></span></a>
+  <a href="#t-cine"><span class="ti">🎬</span><span><div class="tn">アンパンマン 儿童上映会 ＋ 马戏</div><div class="td">12/20（日）· 11:00 场或 14:00 场</div></span></a>
   <a href="#t-xmas"><span class="ti">🎄</span><span><div class="tn">上野 圣诞降临节</div><div class="td">日期待定 · 傍晚</div></span></a>
   <a href="#t-sky"><span class="ti">🗼</span><span><div class="tn">晴空塔 梦幻圣诞</div><div class="td">日期待定 · 傍晚</div></span></a>
   <a href="#t-rop"><span class="ti">✨</span><span><div class="tn">六本木 圣诞灯饰</div><div class="td">日期待定 · 傍晚</div></span></a>
@@ -171,6 +175,44 @@
       <li>9:00〜16:30（最后入园 16:00）· <b>每周一休园</b></li>
       <li>园内禁止带酒、不能玩球类游戏</li>
       <li>官网：<a target="_blank" rel="noopener" href="https://policies.env.go.jp/national-garden/shinjukugyoen/index.html" style="color:#0369a1">新宿御苑</a> · 红叶：<a target="_blank" rel="noopener" href="https://weathernews.jp/koyo/spot/24435/" style="color:#0369a1">weathernews</a></li>
+    </ul>
+  </div>
+</article>
+<article class="day cine" id="t-cine">
+  <div class="cover">
+    <div class="when">12/20（日）· ① 11:00〜12:35 或 ② 14:00〜15:35</div>
+    <h2>アンパンマン 儿童上映会 ＋ 马戏（ちびっこシネマ）</h2>
+    <div class="chips"><span>🎬 电影＋马戏</span><span>🎟 大人 1,500 · 孩子 900</span><span>💴 3,900 円</span></div>
+  </div>
+
+  <div class="body">
+    <div class="sec">🕚 大概的流程（11:00 场）</div>
+    <div class="gantt">
+      <a class="g-row" href="#c1"><div class="g-lb"><span class="g-ic">🚶</span>去会场・入场<em>30 分</em></div><div class="g-tr"><i class="ride" style="width:33%"></i></div></a>
+      <a class="g-row" href="#c2"><div class="g-lb"><span class="g-ic">🎪</span>马戏表演<em>30 分</em></div><div class="g-tr"><i class="play" style="width:33%"></i></div></a>
+      <a class="g-row" href="#c3"><div class="g-lb"><span class="g-ic">🎬</span>看电影<em>1 小时</em></div><div class="g-tr"><i class="leaf" style="width:67%"></i></div></a>
+      <a class="g-row" href="#c4"><div class="g-lb"><span class="g-ic">🍱</span>午饭<em>1 小时</em></div><div class="g-tr"><i class="eat" style="width:67%"></i></div></a>
+      <p class="g-sum">11:00 开演 → 12:35 结束 → 午饭后回家，午睡前到家</p>
+    </div>
+    <ol class="tl">
+      <li id="c1"><span class="ico">🚶</span><div><div class="tm">10:30 – 11:00<span class="dur">30 分</span></div><div class="tt">到会场，先上厕所</div><div class="ds">会场是区民会馆的大厅（地址看传单）</div></div></li>
+      <li id="c2" class="hl"><span class="ico">🎪</span><div><div class="tm">11:00 – 11:30<span class="dur">约 30 分</span></div><div class="tt">马戏表演</div><div class="ds">小さなサーカス団 TALATTALATTA，每场电影前都有</div></div></li>
+      <li id="c3" class="hl"><span class="ico">🎬</span><div><div class="tm">11:30 – 12:35<span class="dur">约 1 小时</span></div><div class="tt">《それいけ！アンパンマン パンタンと約束の星》</div><div class="ds">可以说话、随时进出、场内不全黑 · 看腻了去涂色・拍照角・儿童广场</div></div></li>
+      <li id="c4"><span class="ico">🍱</span><div><div class="tm">12:40 – 13:40<span class="dur">1 小时</span></div><div class="tt">午饭，然后回家</div><div class="ds">地方还没定</div></div></li>
+    </ol>
+
+    <div class="sec">🎒 带什么</div>
+    <div class="bring">
+      <div><b>🥤</b>水・零食</div>
+      <div><b>🧻</b>湿巾</div>
+      <div><b>🧸</b>孩子喜欢的玩偶</div>
+    </div>
+
+    <div class="sec">⚠️ 注意</div>
+    <ul class="tips">
+      <li><b>票怎么买还不知道</b>：传单上没写，网上也没查到这一场。其他地方的同名活动是全席指定</li>
+      <li>票价（含税）：一般（中学生以上）1,500 · 子ども（幼儿〜小学生）900 · 更小的孩子要坐位子也买子ども票</li>
+      <li>14:00 场是 14:00〜15:35，选哪场还没定</li>
     </ul>
   </div>
 </article>
